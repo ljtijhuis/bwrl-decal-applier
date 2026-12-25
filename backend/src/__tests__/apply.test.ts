@@ -179,12 +179,14 @@ describe('per-car-model compositing', () => {
     ['bmw-m4-gt3-bwec'],
     ['corvette-z06-gt3r-bwec'],
     ['ferrari-296-gt3-bwec'],
-    ['lamborghini-huracan-gt3-evo-bwec'],
+    ['lamborghini-temerario-gt3-centered-bwec'],
+    ['lamborghini-temerario-gt3-alternate-bwec'],
     ['mclaren-720s-gt3-bwec'],
     ['mercedes-amg-gt3-evo-bwec'],
     ['ford-mustang-gt3-bwec'],
     ['porsche-992-gt3r-bwec'],
     ['acura-arx-06-gtp'],
+    ['aston-martin-valkyrie-gtp'],
     ['bmw-m-hybrid-v8-gtp'],
     ['cadillac-v-series-r-gtp'],
     ['ferrari-499p'],
@@ -206,7 +208,8 @@ describe('per-car-model compositing', () => {
     ['bmw-m4-gt3-sprint'],
     ['corvette-z06-gt3r-sprint'],
     ['ferrari-296-gt3-sprint'],
-    ['lamborghini-huracan-gt3-evo-sprint'],
+    ['lamborghini-temerario-gt3-centered-sprint'],
+    ['lamborghini-temerario-gt3-alternate-sprint'],
     ['mclaren-720s-gt3-sprint'],
     ['mercedes-amg-gt3-evo-sprint'],
     ['ford-mustang-gt3-sprint'],
@@ -225,14 +228,19 @@ describe('per-car-model compositing', () => {
     }
   );
 
-  test.each(classDecalCars)(
-    'composites %s with driverClass AM and returns PNG',
-    async (carModelId) => {
+  const sprintCases = classDecalCars.flatMap(([id]) =>
+    (id.startsWith('lamborghini-temerario-') ? ['AM', 'PRO-AM', 'PRO', 'ROOKIE'] : ['AM'])
+      .map((driverClass) => [id, driverClass])
+  );
+
+  test.each(sprintCases)(
+    'composites %s with driverClass %s and returns PNG',
+    async (carModelId, driverClass) => {
       const res = await request(app)
         .post('/api/apply')
         .attach('livery', liveryBuffer, { filename: 'livery.png', contentType: 'image/png' })
         .field('carModel', carModelId)
-        .field('driverClass', 'AM');
+        .field('driverClass', driverClass);
       expect(res.status).toBe(200);
       expect(res.headers['content-type']).toMatch(/image\/png/);
     }
