@@ -78,16 +78,29 @@
         }
       }
     },
-    "lamborghini-huracan-gt3-evo-sprint": {
-      "label": "Lamborghini Huracán GT3 Evo",
+    "lamborghini-temerario-gt3-centered-sprint": {
+      "label": "Lamborghini Temerario GT3 (Centered)",
       "group": "GT3 Sprint",
       "decals": {
         "base": [],
         "classSpecific": {
-          "AM":     [{ "file": "gt3-am/lamborghini-huracan-gt3-evo.png",     "x": 0, "y": 0, "width": 2048, "height": 2048 }],
-          "PRO-AM": [{ "file": "gt3-proam/lamborghini-huracan-gt3-evo.png",  "x": 0, "y": 0, "width": 2048, "height": 2048 }],
-          "PRO":    [{ "file": "gt3-pro/lamborghini-huracan-gt3-evo.png",    "x": 0, "y": 0, "width": 2048, "height": 2048 }],
-          "ROOKIE": [{ "file": "gt3-rookie/lamborghini-huracan-gt3-evo.png", "x": 0, "y": 0, "width": 2048, "height": 2048 }]
+          "AM":     [{ "file": "gt3-am/lamborghini-temerario-gt3-centered.png",     "x": 0, "y": 0, "width": 2048, "height": 2048 }],
+          "PRO-AM": [{ "file": "gt3-proam/lamborghini-temerario-gt3-centered.png",  "x": 0, "y": 0, "width": 2048, "height": 2048 }],
+          "PRO":    [{ "file": "gt3-pro/lamborghini-temerario-gt3-centered.png",    "x": 0, "y": 0, "width": 2048, "height": 2048 }],
+          "ROOKIE": [{ "file": "gt3-rookie/lamborghini-temerario-gt3-centered.png", "x": 0, "y": 0, "width": 2048, "height": 2048 }]
+        }
+      }
+    },
+    "lamborghini-temerario-gt3-alternate-sprint": {
+      "label": "Lamborghini Temerario GT3 (Alternate)",
+      "group": "GT3 Sprint",
+      "decals": {
+        "base": [],
+        "classSpecific": {
+          "AM":     [{ "file": "gt3-am/lamborghini-temerario-gt3-alternate.png",     "x": 0, "y": 0, "width": 2048, "height": 2048 }],
+          "PRO-AM": [{ "file": "gt3-proam/lamborghini-temerario-gt3-alternate.png",  "x": 0, "y": 0, "width": 2048, "height": 2048 }],
+          "PRO":    [{ "file": "gt3-pro/lamborghini-temerario-gt3-alternate.png",    "x": 0, "y": 0, "width": 2048, "height": 2048 }],
+          "ROOKIE": [{ "file": "gt3-rookie/lamborghini-temerario-gt3-alternate.png", "x": 0, "y": 0, "width": 2048, "height": 2048 }]
         }
       }
     },
@@ -185,11 +198,18 @@
         "base": [{ "file": "bwec-gt3/ferrari-296-gt3.png", "x": 0, "y": 0, "width": 2048, "height": 2048 }]
       }
     },
-    "lamborghini-huracan-gt3-evo-bwec": {
-      "label": "Lamborghini Huracán GT3 Evo",
+    "lamborghini-temerario-gt3-centered-bwec": {
+      "label": "Lamborghini Temerario GT3 (Centered)",
       "group": "BWEC",
       "decals": {
-        "base": [{ "file": "bwec-gt3/lamborghini-huracan-gt3-evo.png", "x": 0, "y": 0, "width": 2048, "height": 2048 }]
+        "base": [{ "file": "bwec-gt3/lamborghini-temerario-gt3-centered.png", "x": 0, "y": 0, "width": 2048, "height": 2048 }]
+      }
+    },
+    "lamborghini-temerario-gt3-alternate-bwec": {
+      "label": "Lamborghini Temerario GT3 (Alternate)",
+      "group": "BWEC",
+      "decals": {
+        "base": [{ "file": "bwec-gt3/lamborghini-temerario-gt3-alternate.png", "x": 0, "y": 0, "width": 2048, "height": 2048 }]
       }
     },
     "mclaren-720s-gt3-bwec": {
